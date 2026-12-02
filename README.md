@@ -60,7 +60,7 @@ The database consists of six interconnected tables.
 
 The schema is normalized using **Primary Keys**, **Foreign Keys**, and relational constraints to maintain data integrity.
 
-![ERD](https://github.com/parrithi/Library-System-Management/blob/main/ERD_Library.png)
+![ERD](https://github.com/parrithi/Library-Operations-Analytics/blob/main/ERD_Library.png)
 
 ---
 
